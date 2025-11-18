@@ -1,0 +1,4 @@
+id,model,seats,type,cargo_tons
+AC1,Boeing 737,160,passenger,0
+AC2,Airbus A330,250,passenger,0
+AC3,Boeing 747,0,cargo,120
